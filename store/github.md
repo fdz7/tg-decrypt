@@ -62,7 +62,7 @@ privacy-first android-16
 - [x] `README.it.md` (Italian version, linked from the README)
 - [x] `LICENSE` (MIT) + `.gitignore`
 - [x] `git init`, initial commit, push (`2b3706f` on `main`)
-- [x] Repo created: https://github.com/kimcerra8831337/tg-decrypt — About + 20 topics
+- [x] Repo created: https://github.com/fdz7/tg-decrypt — About + 20 topics
 - [x] Release `v1.0` with `TG-Decrypt-final.apk` (asset + SHA-256)
 - [ ] Upload the social preview (1280×640)
 - [ ] Once on the Play Store: add the store URL in the About «Website» field
