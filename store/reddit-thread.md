@@ -55,3 +55,55 @@ setup, tell me!
   (some subreddits prefer links in comments)
 - **Tone:** reply to every comment in the first 24h — Reddit rewards it
 - Italian version available on request (store/listing-it.md style)
+
+---
+
+## Title IT (choose one, ≤300 chars)
+
+1. **Telegram cancella per sempre le foto con timer e «vista una volta». Ho fatto un'app open source che le salva**
+2. **TG Decrypt — app Android open source che decripta le foto effimere di Telegram (AES-256-CTR, zero permission)**
+3. **Ho fatto una piccola app Android che salva le foto a autodistruzione di Telegram prima che spariscano (open source, senza permission)**
+
+## Body IT
+
+Ciao a tutti — ho lavorato a **TG Decrypt**, una piccola app Android open
+source che recupera i media effimeri di Telegram: foto e video mandati con
+il timer o impostati «vista una volta».
+
+**Il problema:** Telegram conserva questi file nella cache cifrati (`.enc`
+più una chiave separata `.enc.key`) e alla scadenza li cancella entrambi.
+Una volta persi sono persi per sempre — con la cifratura per-file e il TRIM,
+il recupero dopo la cancellazione è praticamente impossibile.
+
+**Cosa fa l'app:**
+
+- Scansiona la cache di Telegram (esterna + interna, path multipli — funziona
+  anche su WSA ed emulatori)
+- Decripta ogni coppia in AES-256-CTR con la chiave per-file
+- Salva copie in chiaro in `Pictures/Telegram Decrypted` — foto, video e
+  voice a risoluzione originale
+- Modalità «solo i nuovi» + job giornaliero: nessun duplicato, nulla da rifare
+- Stato per ogni file (pronta / senza chiave / decriptata) e tap per
+  decriptare un singolo file
+
+**Bonus:** l'APK è anche un modulo LSPosed — con LSPosed attivo rimuove il
+`FLAG_SECURE`, quindi gli screenshot funzionano anche nelle chat protette e
+segrete.
+
+**La parte noiosa di cui vado fiero:** zero permission, zero rete, zero
+analytics. Nessun account, nessun annuncio. Kotlin + Material 3, minSdk 29 →
+target 36. I telefoni rootati hanno la funzione completa (legge la cache
+interna dove Telegram tiene le chiavi); senza root la lista dei media, le
+anteprime e la decriptazione dove i permessi lo consentono.
+
+Open source (MIT): https://github.com/fdz7/tg-decrypt
+APK: https://github.com/fdz7/tg-decrypt/releases/tag/v1.0
+
+Feedback benvenuto — soprattutto se la cache di Telegram da voi ha un layout
+diverso (già provo vari path). E se il bonus screenshot si comporta male sul
+vostro setup, fatemelo sapere!
+
+## Note di pubblicazione IT
+
+- **Sub:** r/Italia, r/AndroidItalia, r/Telegram — bonus r/SideProject
+- Stessi allegati immagini e stesso primo commento con i link
