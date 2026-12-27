@@ -1,0 +1,10 @@
+<resources>
+    <color name="ic_launcher_background">#1E96F2</color>
+    <color name="accent">#1C84C4</color>
+    <color name="tonal_bg">#CFE3F0</color>
+    <color name="tonal_fg">#0E3A54</color>
+    <color name="st_ok">#0B8043</color>
+    <color name="st_warn">#B26A00</color>
+    <color name="st_err">#B3261E</color>
+    <color name="st_muted">#5F6368</color>
+</resources>

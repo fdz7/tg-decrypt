@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menuScan"
+        android:title="@string/scan"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/menuDecryptNew"
+        android:title="@string/decrypt_new"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/menuDecryptAll"
+        android:title="@string/decrypt_all"
+        android:showAsAction="never" />
+</menu>

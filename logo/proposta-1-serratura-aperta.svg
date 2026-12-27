@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <rect x="0" y="0" width="108" height="108" rx="24" fill="#CFE3F0"/>
+  <!-- lucchetto aperto: shackle -->
+  <path d="M44 54 V42 a11 11 0 0 1 22 0 v6" fill="none" stroke="#0E3A54" stroke-width="9" stroke-linecap="round"/>
+  <!-- corpo -->
+  <rect x="26" y="52" width="56" height="42" rx="10" fill="#1C84C4"/>
+  <!-- foto dentro il corpo -->
+  <rect x="34" y="60" width="40" height="26" rx="4" fill="#FFFFFF"/>
+  <path d="M40 82 L52 68 L60 77 L66 71 L70 82 Z" fill="#1C84C4"/>
+  <circle cx="66" cy="67" r="4.5" fill="#CFE3F0"/>
+</svg>

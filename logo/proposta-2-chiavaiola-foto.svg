@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <rect x="0" y="0" width="108" height="108" rx="24" fill="#1C84C4"/>
+  <!-- card foto -->
+  <rect x="22" y="22" width="64" height="64" rx="12" fill="#FFFFFF"/>
+  <!-- montagna + sole dentro la card -->
+  <path d="M28 80 L46 58 L58 71 L66 62 L80 80 Z" fill="#1C84C4"/>
+  <circle cx="70" cy="40" r="7" fill="#CFE3F0"/>
+  <!-- chiavaiola: negative space blu -->
+  <circle cx="54" cy="46" r="9" fill="#1C84C4"/>
+  <path d="M49 50 L59 50 L63 66 L45 66 Z" fill="#1C84C4"/>
+</svg>

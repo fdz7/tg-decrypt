@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Proposta 2 (foto + chiavaiola) in safe-zone adaptive icon:
+     card foto bianca, montagna blu, sole azzurro, chiavaiola di negative space -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,32 h28 a8,8 0 0 1 8,8 v28 a8,8 0 0 1 -8,8 h-28 a8,8 0 0 1 -8,-8 v-28 a8,8 0 0 1 8,-8 z" />
+    <path
+        android:fillColor="#1C84C4"
+        android:pathData="M34.5,73.5 L41.5,63 L57,69.75 L66.75,65 L73.5,73.5 Z" />
+    <path
+        android:fillColor="#CFE3F0"
+        android:pathData="M66,43.5 m-5.25,0 a5.25,5.25 0 1,0 10.5,0 a5.25,5.25 0 1,0 -10.5,0 z" />
+    <path
+        android:fillColor="#1C84C4"
+        android:pathData="M54,48 m-6.75,0 a6.75,6.75 0 1,0 13.5,0 a6.75,6.75 0 1,0 -13.5,0 z" />
+    <path
+        android:fillColor="#1C84C4"
+        android:pathData="M50.25,51.75 L60.75,51.75 L63.75,63 L47.25,63 Z" />
+</vector>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TG Decrypt</string>
+    <string name="scan">Scansiona cache Telegram</string>
+    <string name="decrypt_all">Decripta tutto</string>
+    <string name="decrypt_new">Decripta solo i nuovi</string>
+    <string name="status_idle">Premi «Scansiona» per cercare i file .enc + .enc.key nella cache di Telegram.</string>
+    <string name="no_root">Root non disponibile: serve su (Magisk / KernelSU / APatch).</string>
+    <string name="out_folder">Cartella di uscita: Pictures/Telegram Decrypted</string>
+    <string name="info_title">Come funziona</string>
+    <string name="info_body">Le foto a autodistruzione (timer o «visualizza una volta») di Telegram finiscono nella cache come .enc cifrati in AES-256-CTR; la chiave (48 byte: key 32 + IV 16) sta in un file .enc.key separato. Quest\'app unisce le coppie, decripta e salva una copia in chiaro in Pictures/Telegram Decrypted.\n\nBlocco screenshot: l\'app è anche modulo LSPosed — se LSPosed è installato e il modulo è attivo (scope: Telegram), il FLAG_SECURE viene rimosso e gli screenshot nelle chat protette funzionano. Senza LSPosed: modulo framework o patch apktool di Telegram.</string>
+    <string name="row_ready">pronta</string>
+    <string name="row_nokey">senza chiave</string>
+    <string name="row_done">decriptata</string>
+    <string name="row_failed">errore</string>
+    <string name="row_seen">gia fatto</string>
+</resources>
