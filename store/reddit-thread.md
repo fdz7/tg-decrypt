@@ -50,6 +50,8 @@ setup, tell me!
 
 - **Subreddits (in order):** r/androidapps (flair: Open Source), r/Telegram,
   r/SideProject · bonus: r/privacy (zero-permissions angle), r/android
+- **Body language per sub:** EN → r/androidapps, r/SideProject, r/Telegram,
+  r/privacy, r/android · IT → r/Italia, r/AndroidItalia
 - **Attach 2–3 images:** `screenshots/ui-3-lista.png` (status list),
   `screenshots/ui-15-api36-decripta.png` (main screen),
   `screenshots/ui-19-launcher-logo.png` (launcher icon)
@@ -110,4 +112,6 @@ vostro setup, fatemelo sapere!
 ## Note di pubblicazione IT
 
 - **Sub:** r/Italia, r/AndroidItalia, r/Telegram — bonus r/SideProject
+- **Corpo IT** per r/Italia e r/AndroidItalia; corpo EN per r/Telegram e
+  r/SideProject
 - Stessi allegati immagini e stesso primo commento con i link
