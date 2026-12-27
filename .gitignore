@@ -18,4 +18,5 @@ captures/
 
 # Harness
 .opencode/
-.playwright-mcp/*-repo.png
+.playwright-mcp/
+*-repo.png
