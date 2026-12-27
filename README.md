@@ -9,13 +9,7 @@
 <p align="center"><em>Preserving Telegram's ephemeral media — on-device, at original resolution.</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/API_29%2B-3DDC84?logo=android&logoColor=white" alt="minSdk 29">
-  <img src="https://img.shields.io/badge/target_SDK-36_%28Android_16%29-3DDC84?logo=android&logoColor=white" alt="target SDK 36">
-  <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.0">
-  <img src="https://img.shields.io/badge/permissions-0-brightgreen" alt="zero permissions">
-  <img src="https://img.shields.io/badge/no-network-brightgreen" alt="zero network">
-  <img src="https://img.shields.io/badge/LSPosed-module-2F81F7" alt="LSPosed module">
-  <img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT license">
+  <img src="assets/badges.svg" alt="API 29+ · target SDK 36 (Android 16) · Kotlin 2.0 · zero permissions · zero network · LSPosed module · MIT license">
 </p>
 
 **TG Decrypt preserves Telegram's ephemeral media.**
