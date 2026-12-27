@@ -2,6 +2,8 @@
 
 ## Title (choose one, ≤300 chars)
 
+✅ **Scelto:** Telegram deletes your timer and «view once» photos forever — I built an open-source app that saves them before they vanish
+
 1. **Telegram deletes your timer and «view once» photos forever. I built an open-source app that keeps them**
 2. **TG Decrypt — open-source Android app that decrypts Telegram's ephemeral photos (AES-256-CTR, zero permissions)**
 3. **I built a tiny Android app that saves Telegram's self-destructing photos before they vanish (open source, no permissions)**
@@ -59,6 +61,8 @@ setup, tell me!
 ---
 
 ## Title IT (choose one, ≤300 chars)
+
+✅ **Scelto:** Telegram cancella per sempre le foto con timer e «vista una volta» — ho fatto un'app open source che le salva prima che spariscano
 
 1. **Telegram cancella per sempre le foto con timer e «vista una volta». Ho fatto un'app open source che le salva**
 2. **TG Decrypt — app Android open source che decripta le foto effimere di Telegram (AES-256-CTR, zero permission)**
