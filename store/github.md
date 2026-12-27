@@ -13,13 +13,13 @@ Everything to paste when creating / publishing the repo on GitHub.
 
 ## About (description field, ≤ 350 chars)
 
-> Android utility that preserves Telegram's ephemeral media: pairs the
-> encrypted `.enc` files in Telegram's cache with their per-file keys,
-> decrypts them with AES-256-CTR and exports clear copies to the gallery at
-> original resolution. Root optional · zero permissions · no network ·
-> includes an LSPosed module that re-enables screenshots in protected chats.
+> Android utility that preserves Telegram's ephemeral media: pairs cached
+> `.enc` files with their per-file keys, decrypts with AES-256-CTR and
+> exports clear copies to the gallery at original resolution. Root optional
+> · zero permissions · no network · LSPosed module re-enables screenshots in
+> protected chats.
 
-(~324 chars)
+(~330 chars — GitHub enforces 350 on the description field)
 
 ### Versione italiana (se preferisci l'IT nel campo About)
 
@@ -61,8 +61,8 @@ privacy-first android-16
 - [x] English `README.md` (badges, screenshots, features, build)
 - [x] `README.it.md` (Italian version, linked from the README)
 - [x] `LICENSE` (MIT) + `.gitignore`
-- [ ] `git init`, initial commit, push (folder is not a git repo yet)
-- [ ] Create the repo on GitHub, paste About + topics
-- [ ] Upload the social preview
-- [ ] Tag `v1.0` + release with the APK
+- [x] `git init`, initial commit, push (`2b3706f` on `main`)
+- [x] Repo created: https://github.com/kimcerra8831337/tg-decrypt — About + 20 topics
+- [x] Release `v1.0` with `TG-Decrypt-final.apk` (asset + SHA-256)
+- [ ] Upload the social preview (1280×640)
 - [ ] Once on the Play Store: add the store URL in the About «Website» field
