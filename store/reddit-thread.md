@@ -114,4 +114,64 @@ vostro setup, fatemelo sapere!
 - **Sub:** r/Italia, r/AndroidItalia, r/Telegram — bonus r/SideProject
 - **Corpo IT** per r/Italia e r/AndroidItalia; corpo EN per r/Telegram e
   r/SideProject
+
+---
+
+## First comment (postalo subito dopo il thread)
+
+### EN
+
+> Link dump: repo https://github.com/fdz7/tg-decrypt · APK (v1.0)
+> https://github.com/fdz7/tg-decrypt/releases/tag/v1.0
+> How it works in one line: Telegram caches timer / view-once media as
+> AES-256-CTR-encrypted `.enc` files plus a separate `.enc.key`; TG Decrypt
+> pairs them, decrypts, and drops clear copies in
+> `Pictures/Telegram Decrypted`. Root optional, zero permissions.
+
+### IT
+
+> Link: repo https://github.com/fdz7/tg-decrypt · APK (v1.0)
+> https://github.com/fdz7/tg-decrypt/releases/tag/v1.0
+> In una riga: Telegram tiene i media effimeri in cache come `.enc` cifrati
+> AES-256-CTR più una `.enc.key` separata; TG Decrypt unisce le coppie,
+> decripta e mette le copie in chiaro in `Pictures/Telegram Decrypted`. Root
+> opzionale, zero permission.
+
+## Reply templates (Q&A pronti)
+
+**«Serve il root?» / «Root needed?»**
+- IT: No — con root (Magisk / KernelSU / APatch) la funzione completa (legge
+  anche la cache interna dove Telegram tiene le chiavi); senza root lista
+  media, anteprime e decriptazione dove i permessi lo consentono. Funziona
+  anche su WSA ed emulatori.
+- EN: No — rooted (Magisk / KernelSU / APatch) = full function (it also
+  reads the internal cache where Telegram keeps the keys); unrooted = media
+  list, previews and decryption wherever permissions allow. Works on WSA and
+  emulators too.
+
+**«E iOS?» / «iOS?»**
+- IT: Solo Android (Telegram for Android): iOS conserva i media in modo
+  diverso. Magari un giorno.
+- EN: Android only (Telegram for Android) — iOS stores its media differently.
+  Maybe someday.
+
+**«Lo trovi su Play Store?» / «Play Store?»**
+- IT: Per ora APK dalle release GitHub (v1.0); il listing Play Store è
+  pronto in IT+EN, in attesa di pubblicazione.
+- EN: APK from GitHub releases (v1.0) for now; the Play Store listing is
+  prepared in IT+EN, pending publish.
+
+**«Privacy?» / «Privacy?»**
+- IT: Zero permission, zero rete, zero analytics: nessun account, nessun
+  annuncio, tutto resta sul telefono.
+- EN: Zero permissions, zero network, zero analytics: no account, no ads,
+  everything stays on-device.
+
+**«Blocco screenshot / LSPosed?»**
+- IT: Attiva il modulo LSPosed (scope: Telegram): il `FLAG_SECURE` viene
+  rimosso e gli screenshot funzionano anche nelle chat protette. Senza
+  LSPosed l'app decripta comunque.
+- EN: Enable the LSPosed module (scope: Telegram): `FLAG_SECURE` is cleared
+  and screenshots work in protected chats too. Without LSPosed the app still
+  decrypts.
 - Stessi allegati immagini e stesso primo commento con i link
